@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\bin\Debug\net10.0\ModernFeaturesConsole.exe
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\bin\Debug\net10.0\ModernFeaturesConsole.deps.json
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\bin\Debug\net10.0\ModernFeaturesConsole.runtimeconfig.json
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\bin\Debug\net10.0\ModernFeaturesConsole.dll
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\bin\Debug\net10.0\ModernFeaturesConsole.pdb
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.dll
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\refint\ModernFeaturesConsole.dll
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.pdb
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ref\ModernFeaturesConsole.dll
