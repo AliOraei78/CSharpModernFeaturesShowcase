@@ -23,4 +23,10 @@ A clean console application demonstrating key modern C# features, with a focus o
 ### Value-based Equality
 - Automatic equality comparison based on property values (even in inherited records).
 
+### Record Structs
+
+- `record struct` for value-type immutable data.
+- Automatic equality, ToString, with-expression.
+- Manual performance comparison with regular struct (faster equality, better ToString).
+
 ## Project Structure

@@ -1,7 +1,47 @@
-﻿using System.Linq.Expressions;
+﻿
+using System.Diagnostics;
+public struct PointStruct
+{
+    public int X { get; set; }
+    public int Y { get; set; }
+
+    public PointStruct(int x, int y)
+    {
+        X = x; 
+        Y = y; 
+    }
+
+    public void Introduce() => Console.WriteLine($"X: {X}, Y: {Y}");
+}
+
+public record struct PointRecordStruct(int  X, int Y)
+{
+    public void Introduce() => Console.WriteLine($"X: {X}, Y: {Y}");
+}
+
+public struct MoneyStruct
+{
+    public string Currency { get; set; }
+    public decimal Amount { get; set; }
+
+    public MoneyStruct(string currency, decimal amount)
+    {
+        Currency = currency;
+        Amount = amount;
+    }
+
+    public void Introduce() => Console.WriteLine($"Currency: {Currency}, Amount: {Amount}");
+}
+
+public record struct MoneyRecordStruct(string Currency, decimal Amount)
+{
+    public void Introduce() => Console.WriteLine($"Currency: {Currency}, Amount: {Amount}");
+}
+
 
 public class Program
 {
+    private const int Count = 1_000_000;
     public static void Main(string[] args)
     {
         var person = new Person("Alex", 30, 1);
@@ -61,6 +101,44 @@ public class Program
         Console.WriteLine($"emp1 == emp3 ? {emp4 == emp6}");
         Console.WriteLine($"emp1.Equals(emp3) ? {emp4.Equals(emp6)}");
         Console.WriteLine("----------\n\n");
+
+        Console.WriteLine("Noraml struct comparison");
+        var stopwatch = Stopwatch.StartNew();
+        var structList = new List<PointStruct>(Count);
+        long memoryBefore = GC.GetTotalMemory(true);
+
+        for (int i = 0; i < Count; i++)
+            structList.Add(new PointStruct(i, i * 2));
+
+        stopwatch.Stop();
+        long memoryAfter = GC.GetTotalMemory(true);
+
+        Console.WriteLine($"CreationTime: {stopwatch.ElapsedMilliseconds} ms");
+        Console.WriteLine($"Memory usage: {memoryAfter - memoryBefore} bytes");
+        Console.WriteLine("----------\n\n");
+
+        var s1 = new PointStruct(12, 23);
+        var s2 = new PointStruct(12, 23);
+        Console.WriteLine($"s1 == s2 ? {s1.Equals(s2)}");
+
+        Console.WriteLine("Record struct comparison");
+        stopwatch = Stopwatch.StartNew();
+        var recordStructList = new List<PointRecordStruct>(Count);
+        memoryBefore = GC.GetTotalMemory(true);
+
+        for(int i = 0; i < Count; i++)
+            recordStructList.Add(new PointRecordStruct(i, i * 2));
+
+        stopwatch.Stop();
+        memoryAfter = GC.GetTotalMemory(true);
+
+        Console.WriteLine($"CreationTime: {stopwatch.ElapsedMilliseconds} ms");
+        Console.WriteLine($"Memory usage: {memoryAfter - memoryBefore} bytes");
+        Console.WriteLine("----------\n\n");
+
+        var rs1 = new PointRecordStruct(12, 23);
+        var rs2 = new PointRecordStruct(12, 23);
+        Console.WriteLine($"s1 == s2 ? {rs1.Equals(rs2)}");
 
         Console.ReadKey();
     }
