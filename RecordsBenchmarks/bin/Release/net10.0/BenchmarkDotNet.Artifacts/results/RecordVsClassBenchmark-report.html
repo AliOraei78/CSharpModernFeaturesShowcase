@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>RecordVsClassBenchmark-20251216-164041</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Windows 11 (10.0.26200.7171/25H2/2025Update/HudsonValley2)
+Intel Core i9-14900HX 2.20GHz, 1 CPU, 32 logical and 24 physical cores
+.NET SDK 10.0.100
+  [Host]     : .NET 10.0.0 (10.0.0, 10.0.25.52411), X64 RyuJIT x86-64-v3
+  DefaultJob : .NET 10.0.0 (10.0.0, 10.0.25.52411), X64 RyuJIT x86-64-v3
+</code></pre>
+<pre><code></code></pre>
+
+<table>
+<thead><tr><th>Method    </th><th>Mean </th><th>Error</th><th>StdDev</th><th>Median</th><th>Gen0</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>Create_Classes</td><td>31,108.4 &mu;s</td><td>2,628.01 &mu;s</td><td>7,748.76 &mu;s</td><td>33,834.7 &mu;s</td><td>4187.5000</td><td>79199920 B</td>
+</tr><tr><td>Create_Records</td><td>16,956.4 &mu;s</td><td>189.35 &mu;s</td><td>167.85 &mu;s</td><td>16,950.2 &mu;s</td><td>4187.5000</td><td>79199920 B</td>
+</tr><tr><td>Equality_Classes</td><td>176.8 &mu;s</td><td>0.26 &mu;s</td><td>0.22 &mu;s</td><td>176.8 &mu;s</td><td>-</td><td>-</td>
+</tr><tr><td>Equality_Records</td><td>178.5 &mu;s</td><td>0.50 &mu;s</td><td>0.41 &mu;s</td><td>178.4 &mu;s</td><td>-</td><td>-</td>
+</tr></tbody></table>
+</body>
+</html>

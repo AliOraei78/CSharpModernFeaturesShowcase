@@ -3,4 +3,5 @@
     <File Path="README.md" />
   </Folder>
   <Project Path="ModernFeaturesConsole/ModernFeaturesConsole.csproj" />
+  <Project Path="RecordsBenchmarks/RecordsBenchmarks.csproj" Id="a5faa369-8f4f-41ba-bc3d-d2f295c5daf9" />
 </Solution>

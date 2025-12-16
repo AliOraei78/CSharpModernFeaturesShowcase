@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ModernFeaturesConsole")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e6f3c3b3862aaff6f7d3c0b91331f5a8dba91c2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b934fa757fe040a304463035df0f470b316de1fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("ModernFeaturesConsole")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ModernFeaturesConsole")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

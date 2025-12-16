@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>RecordStructVsStructBenchmark-20251216-165910</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Windows 11 (10.0.26200.7171/25H2/2025Update/HudsonValley2)
+Intel Core i9-14900HX 2.20GHz, 1 CPU, 32 logical and 24 physical cores
+.NET SDK 10.0.100
+  [Host]     : .NET 10.0.0 (10.0.0, 10.0.25.52411), X64 RyuJIT x86-64-v3
+  DefaultJob : .NET 10.0.0 (10.0.0, 10.0.25.52411), X64 RyuJIT x86-64-v3
+</code></pre>
+<pre><code></code></pre>
+
+<table>
+<thead><tr><th>Method          </th><th>Mean</th><th>Error</th><th>StdDev</th><th>Gen0</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>Create_Structs</td><td>8,031.4 &mu;s</td><td>118.31 &mu;s</td><td>110.67 &mu;s</td><td>1273.4375</td><td>24000000 B</td>
+</tr><tr><td>Create_RecordStructs</td><td>177.9 &mu;s</td><td>0.65 &mu;s</td><td>0.60 &mu;s</td><td>-</td><td>-</td>
+</tr><tr><td>Equality_Structs</td><td>4,415.4 &mu;s</td><td>88.23 &mu;s</td><td>154.52 &mu;s</td><td>2546.8750</td><td>48000000 B</td>
+</tr><tr><td>Equality_RecordStructs</td><td>177.3 &mu;s</td><td>0.93 &mu;s</td><td>0.87 &mu;s</td><td>-</td><td>-</td>
+</tr></tbody></table>
+</body>
+</html>
