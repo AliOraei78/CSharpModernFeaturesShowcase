@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\C# projects\\CSharpModernFeaturesShowcase\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B43A78C-0B04-BC13-AD7B-A92A2206E32E}|ModernFeaturesConsole\\ModernFeaturesConsole.csproj|c:\\users\\asus\\desktop\\c# projects\\csharpmodernfeaturesshowcase\\modernfeaturesconsole\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{2B43A78C-0B04-BC13-AD7B-A92A2206E32E}|ModernFeaturesConsole\\ModernFeaturesConsole.csproj|solutionrelative:modernfeaturesconsole\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B43A78C-0B04-BC13-AD7B-A92A2206E32E}|ModernFeaturesConsole\\ModernFeaturesConsole.csproj|c:\\users\\asus\\desktop\\c# projects\\csharpmodernfeaturesshowcase\\modernfeaturesconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B43A78C-0B04-BC13-AD7B-A92A2206E32E}|ModernFeaturesConsole\\ModernFeaturesConsole.csproj|solutionrelative:modernfeaturesconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,6 +31,32 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\C# projects\\CSharpModernFeaturesShowcase\\ModernFeaturesConsole\\README.md",
+              "RelativeDocumentMoniker": "ModernFeaturesConsole\\README.md",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\C# projects\\CSharpModernFeaturesShowcase\\ModernFeaturesConsole\\README.md",
+              "RelativeToolTip": "ModernFeaturesConsole\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-16T10:07:18.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\C# projects\\CSharpModernFeaturesShowcase\\ModernFeaturesConsole\\Program.cs",
+              "RelativeDocumentMoniker": "ModernFeaturesConsole\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\C# projects\\CSharpModernFeaturesShowcase\\ModernFeaturesConsole\\Program.cs",
+              "RelativeToolTip": "ModernFeaturesConsole\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:54:28.885Z",
+              "EditorCaption": ""
             }
           ]
         }

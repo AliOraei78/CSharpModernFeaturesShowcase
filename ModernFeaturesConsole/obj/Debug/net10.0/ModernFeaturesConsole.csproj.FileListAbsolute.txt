@@ -12,3 +12,4 @@ C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesCon
 C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.pdb
 C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.genruntimeconfig.cache
 C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ref\ModernFeaturesConsole.dll
+C:\Users\ASUS\Desktop\C# projects\CSharpModernFeaturesShowcase\ModernFeaturesConsole\obj\Debug\net10.0\ModernFeaturesConsole.sourcelink.json
